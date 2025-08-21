@@ -2116,7 +2116,6 @@ let users = [
 // console.log("qadin", female);
 
 
-
 // 2)  age 30 yasindan boyuk olanlari bir arrayde cixarin
 // for (let item of users){
 //     if(item.age>30){
